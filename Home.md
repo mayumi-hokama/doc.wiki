@@ -4,7 +4,7 @@
 # Contents
 
 ## iOS
-- [Autolayout](iOS/Autolayout)
+- [Autolayout][a](https://github.com/mayumi-hokama/doc/wiki/iOS/Autolayout)
 - [画面関連](segue.md)
 - [webView関連](webView.md)
 
