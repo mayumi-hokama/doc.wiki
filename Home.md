@@ -4,9 +4,9 @@
 # Contents
 
 ## iOS
-- [Autolayout](autolayout.md)
-- [画面関連](segue.md)
-- [webView関連](webView.md)
+- [Autolayout](iOS/Autolayout.md)
+- [画面関連](iOS/segue.md)
+- [webView関連](iOS/webView.md)
 
 ## CSS
 
