@@ -4,17 +4,17 @@
 # Contents
 
 ## iOS
-- [Autolayout][a](https://github.com/mayumi-hokama/doc/wiki/iOS/Autolayout)
-- [画面関連](segue.md)
-- [webView関連](webView.md)
+- [Autolayout](Autolayout)
+- [画面関連](segue)
+- [webView関連](webView)
 
 ## CSS
-- [Tips](Tips.md)
+- [Tips](Tips)
 
 
 ## javascript
 
 
 ## サーバー
-- [dockerについて](docker.md)
-- [gitについて](git.md)
+- [dockerについて](docker)
+- [gitについて](git)
