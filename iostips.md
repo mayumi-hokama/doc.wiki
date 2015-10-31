@@ -19,4 +19,5 @@ ATSを無効にし、一部ドメインは有効にする方法。
   </dict>
 </dict>
 ```
-![実際のplistはこちら](wiki/images/plist.png)
+実際のplistです。
+![実際のplistはこちら](https://github.com/mayumi-hokama/doc/wiki/images/plist.png)
