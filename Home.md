@@ -3,7 +3,7 @@
 # Contents
 
 ## iOS
-- [tips](isotips)
+- [tips](iostips)
 - [Autolayout](Autolayout)
 - [画面関連](segue)
 - [webView関連](webView)
