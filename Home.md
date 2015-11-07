@@ -9,7 +9,7 @@
 - [webView関連](webView)
 
 ## CSS
-- [Tips](Tips)
+- [Tips](csstips)
 
 ## javascript
 
