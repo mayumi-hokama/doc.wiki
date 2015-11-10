@@ -12,6 +12,7 @@
 - [Tips](csstips)
 
 ## javascript
+- [Tips](jstips)
 
 ## PHP
 - [Phalcon関連](phalcon)
