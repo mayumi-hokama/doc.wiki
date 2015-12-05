@@ -56,7 +56,7 @@ docker pull centos:centos6
 
 - ポートフォワードしながら起動
 ```
-docker run -d -it -p 50080:80 -p 50443:443 -p 50022:22 --hostname altruism --name altruism centos:6.6 /bin/bash
+docker run -d -it -p 50080:80 -p 50443:443 -p 50022:22 --hostname tenpo --name tenpo centos:6.6/http /bin/bash
 ```
 
 - 起動しているコンテナに接続
@@ -67,4 +67,9 @@ docker attach <コンテナID or NAME>
 - exitして消してしまった場合
 ```
  docker start コンテナID
+```
+
+- 停止したコンテナの削除
+```
+docker rm コンテナID
 ```
