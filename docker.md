@@ -28,9 +28,33 @@ docker run -d -p 49100:22 -p 49102:443 -p 49101:80 --name hokama refcru:base /et
 ```
 docker-machine create --driver virtualbox default
 ```
-- ↑で作ったVMの起動
+
+- VMの一覧
+```
+docker-machine ls
+```
+
+- VMの起動
 ```
 docker-machine start コンテナ名
+```
+
+- VM起動時下記エラー出た場合の対応
+```
+Starting VM...
+Started machines may have new IP addresses. You may need to re-run the `docker-machine env` command.
+```
+
+- 環境設定を行う
+```
+toma-no-MacBook-Air:~ hokamamayumi$ docker-machine env altruism
+export DOCKER_TLS_VERIFY="1"
+export DOCKER_HOST="tcp://192.168.99.101:2376"
+export DOCKER_CERT_PATH="/Users/hokamamayumi/.docker/machine/machines/altruism"
+export DOCKER_MACHINE_NAME="altruism"
+# Run this command to configure your shell:
+# eval "$(docker-machine env altruism)"
+toma-no-MacBook-Air:~ hokamamayumi$ eval "$(docker-machine env altruism)"
 ```
 
 - VMの停止
