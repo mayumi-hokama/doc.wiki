@@ -39,6 +39,11 @@ docker-machine ls
 docker-machine start コンテナ名
 ```
 
+- VMの再起動
+```
+docker-machine restart コンテナ名
+```
+
 - VM起動時下記エラー出た場合の対応
 ```
 Starting VM...
@@ -78,6 +83,11 @@ docker-machine ip コンテナ名
 docker pull centos:centos6
 ```
 
+- インストールしたcentOSを起動
+```
+docker run -i -t centos:centos6 /bin/bash
+```
+
 - ポートフォワードしながら起動
 ```
 docker run -d -it -p 50080:80 -p 50443:443 -p 50022:22 --hostname tenpo --name tenpo centos:6.6/http /bin/bash
@@ -96,4 +106,23 @@ docker attach <コンテナID or NAME>
 - 停止したコンテナの削除
 ```
 docker rm コンテナID
+```
+- docker-machineコマンドhelp
+```
+docker-machine --help
+```
+
+- dockerコマンドhelp
+```
+docker --help
+```
+
+- docker-machine 起動時のエラー
+``
+Error checking TLS connection: Error checking and/or regenerating the certs: There was an error validating certificates for host "192.168.99.101:2376": x509: certificate is valid for 192.168.99.100, not 192.168.99.101
+You can attempt to regenerate them using 'docker-machine regenerate-certs [name]'.
+```
+
+```
+docker-machine regenerate-certs バーチャルボックス名
 ```

@@ -58,3 +58,8 @@ make prefix=/usr/local all
 ```
 make prefix=/usr/local install
 ```
+
+- gitのURL変更
+```
+git remote set-url origin https://team-torino@bitbucket.org/torino-dev/choiplus_web.git
+```

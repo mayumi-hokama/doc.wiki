@@ -112,3 +112,38 @@ SSLCertificateKeyFile /etc/pki/tls/certs/server.key
 Stopping httpd:     [ OK ]
 Starting httpd:     [ OK ]
 ```
+
+- nginxのインストール
+リポジトリファイル作作成
+```
+touch /etc/yum.repos.d/nginx.repo
+vi /etc/yum.repos.d/nginx.repo
+```
+内容
+```
+[nginx]
+name=nginx repo
+baseurl=http://nginx.org/packages/centos/$releasever/$basearch/
+gpgcheck=0
+enabled=1
+```
+インストール
+```
+yum install nginx
+```
+
+設定ファイル書き換え
+```
+ cd /etc/nginx/conf.d/*.conf
+ vi xxxx.conf
+```
+
+設定ファイルチェック
+```
+ /etc/init.d/nginx configtest
+```
+
+設定反映
+```
+/etc/init.d/nginx reload
+```
