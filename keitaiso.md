@@ -69,6 +69,14 @@ curl -XPUT 'http://localhost:9200/_river/resume0422/_meta' -d '{
       - 参考記事：http://shogo82148.github.io/blog/2012/12/15/mecab-python/
       - ガベージコレクション、スコープ問題
 
+### word2vec
+- wikiペディアのデータをダウンロードし、wp2txtで不要なXML削除(1日ぐらいかかる)
+ - 参考記事：http://qiita.com/wwacky/items/8a9eb543171afea90c0a
+
+- word2vecインストールしmakeまでの道のり
+ - 参考記事：http://chalow.net/2014-05-21-1.html
+
+
 ### Tips
 - mongoDBコマンド
  - 参考記事：http://qiita.com/svjunic/items/285e9cf20169d70aa1fa
