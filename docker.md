@@ -118,7 +118,7 @@ docker --help
 ```
 
 - docker-machine 起動時のエラー
-``
+```
 Error checking TLS connection: Error checking and/or regenerating the certs: There was an error validating certificates for host "192.168.99.101:2376": x509: certificate is valid for 192.168.99.100, not 192.168.99.101
 You can attempt to regenerate them using 'docker-machine regenerate-certs [name]'.
 ```
@@ -126,3 +126,6 @@ You can attempt to regenerate them using 'docker-machine regenerate-certs [name]
 ```
 docker-machine regenerate-certs バーチャルボックス名
 ```
+
+## docker hubについて
+ - docker hubへのpush

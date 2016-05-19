@@ -74,8 +74,58 @@ curl -XPUT 'http://localhost:9200/_river/resume0422/_meta' -d '{
  - 参考記事：http://qiita.com/wwacky/items/8a9eb543171afea90c0a
 
 - word2vecインストールしmakeまでの道のり
- - 参考記事：http://chalow.net/2014-05-21-1.html
+ - 参考記事①：http://saiyu.cocolog-nifty.com/zug/2014/02/word2vec-1867.html
+ - 参考記事②：http://chalow.net/2014-05-21-1.html
 
+- python word2vecインストール
+ - 参考記事：http://createfield.com/word2vec%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95
+
+ - 下記エラーになったら、
+
+   ```
+   Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-build-KSh7Wx/word2vec/
+   ```
+
+  - 以下を実行
+
+   ```
+   sudo pip install Cython
+   ```
+
+- Python + word2vec
+ - 参考記事：http://yuku-tech.hatenablog.com/entry/20110623/1308810518   
+
+- gensimをインストール
+ - 参考記事：http://yuku-tech.hatenablog.com/entry/20110623/1308810518
+
+- `ImportError: No module named bz2`
+```
+sudo cp /usr/lib64/python2.6/lib-dynload/bz2.so /opt/python/lib/python2.7/
+```
+
+- word2vecにて100次元の平均値を格納する
+ - Elasticsearch用に新たなindexを作成する
+
+ ```
+ curl -XPUT 'http://localhost:9200/_river/resume0422indexvector/_meta' -d '{
+     "type": "mongodb",
+     "mongodb": {
+       "db": "resume0422",
+       "collection": "vector"
+     },
+     "index": {
+       "name": "resume0422indexvector",
+       "type": "vector"
+     }
+ }'
+ ```
+ - k-meansにてクラスタリングをする
+   - Pythonのライブラリscikit-learnをインストールする
+  ```
+  sudo pip install scikit-learn
+  ```
+
+   - 使ってみる
 
 ### Tips
 - mongoDBコマンド
@@ -92,3 +142,11 @@ curl -XPUT 'http://localhost:9200/_river/resume0422/_meta' -d '{
 
  soffice --headless --convert-to pdf:writer_pdf_Export *.doc
 ```
+- pythonのunicodeについて
+ - 参考記事：http://d.hatena.ne.jp/kaito834/20090921/1253539430
+
+ - 自然言語処理について
+  - 参考記事：http://d.hatena.ne.jp/hiroppon/20130903/1378180060
+
+- pymongoについて
+ - 参考記事：http://yut.hatenablog.com/entry/20110819/1313711055
