@@ -69,7 +69,7 @@ curl -XPUT 'http://localhost:9200/_river/resume0422/_meta' -d '{
       - 参考記事：http://shogo82148.github.io/blog/2012/12/15/mecab-python/
       - ガベージコレクション、スコープ問題
 
-### word2vec
+## word2vec
 - wikiペディアのデータをダウンロードし、wp2txtで不要なXML削除(1日ぐらいかかる)
  - 参考記事：http://qiita.com/wwacky/items/8a9eb543171afea90c0a
 
@@ -119,13 +119,13 @@ sudo cp /usr/lib64/python2.6/lib-dynload/bz2.so /opt/python/lib/python2.7/
      }
  }'
  ```
- - k-meansにてクラスタリングをする
-   - Pythonのライブラリscikit-learnをインストールする
-  ```
-  sudo pip install scikit-learn
-  ```
 
-   - 使ってみる
+## k-meansにてクラスタリングをする
+- Pythonのライブラリscikit-learnをインストールする
+```
+sudo pip install scikit-learn
+```
+ - 使ってみる
 
 ### Tips
 - mongoDBコマンド
