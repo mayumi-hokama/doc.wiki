@@ -1,4 +1,20 @@
 # 形態素解析取り組み
+## ソースファイルの説明
+- script
+  - analysis.sh - 対象ディレクトリのテキストを読み込み、形態素解析処理をしてくれるanalysis.pyを呼び出して処理させる。
+
+  - convert.sh - pdf2txtを使って対象のPDFをテキストに変換し出力する。
+- view
+  - index.php - index.phpからよびだされるview。
+
+
+- analysis.py - 形態素解析を行い、分かち書きしたデータをmongoDBへ格納する。script/anakysis.shから呼び出される。（安さんscriptを多少改変）
+
+- cluster.py - k-meansを使ってクラスタリングを行う。
+
+- index.php - webページから指定した単語で対象のレジュメを検索する。Elasticsearch使用。
+
+- vector.py - word2vecを使ってベクトル化を行う。
 
 ## サーバー準備
 - mecabインストール
