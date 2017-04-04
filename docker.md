@@ -128,4 +128,16 @@ docker-machine regenerate-certs バーチャルボックス名
 ```
 
 ## docker hubについて
- - docker hubへのpush
+- docker hubへのpush
+ - image作成
+ ```
+ docker commit minpakuhost maruo39/minpakuhost:1.0.0
+ ```
+ - login
+ ```
+ docker login
+ ```
+ - push
+ ```
+ docker push maruo39/minpakuhost:1.0.0
+ ```
